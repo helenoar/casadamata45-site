@@ -165,6 +165,8 @@
 .final h2 { margin: 0 auto 12px; font-weight: 300; font-size: clamp(2.2rem, 7vw, 5rem); line-height: 1; letter-spacing: -0.02em; max-width: 14ch; text-wrap: balance; }
 .final p { margin: 0 auto 32px; max-width: 40ch; opacity: 0.9; }
 .final small { display: block; margin-top: 22px; opacity: 0.7; font-size: 13px; }
+.final .credit { margin-top: 56px; font-size: 12px; letter-spacing: 0.08em; opacity: 0.6; }
+.final .credit a { text-decoration: underline; text-underline-offset: 3px; }
 .final .back { display: inline-block; margin-top: 28px; font-size: 14px; opacity: 0.85; }
 
 /* painel de ajustes (só com ?ajustes=1) */

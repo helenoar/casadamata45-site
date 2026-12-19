@@ -138,6 +138,12 @@ export default function Home() {
             Reservar no Airbnb
           </a>
           <small>Cancelamento: política padrão do Airbnb, que varia conforme as datas.</small>
+          <small className={s.credit}>
+            Site feito por{" "}
+            <a href="https://lab360portfolio.vercel.app" target="_blank" rel="noopener noreferrer">
+              LAB 360°™
+            </a>
+          </small>
         </div>
       </section>
     </main>
